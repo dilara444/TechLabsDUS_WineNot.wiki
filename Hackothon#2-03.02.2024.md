@@ -9,5 +9,3 @@ present: Kati, Samuel, Dilara
 -- 
 - prioritized two datasets:
   1. World
-
-test
