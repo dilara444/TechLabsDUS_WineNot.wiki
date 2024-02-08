@@ -4,13 +4,14 @@ present: Kati, Samuel, Dilara
 - Mentor shared existing projects and datasets
 - Samuel and Dilara started to look into the datasets as Ekaterina joined
 - quickly discussed, what we could do with certain datasets
-- collected following ideas: 
 
-1. Project: Netflix - Prime Video - Disney+
+**collected following ideas:** 
+
+**1. Project: Netflix - Prime Video - Disney+**
  * connection between actors & genre & rating & revenue
                       budget & revenue & rating
  * additional idea: Is the revenue (&rating) depending on season and/ or region?
-2. Project: Word happiness & Customer Personality Analysis
+**2. Project: Word happiness & Customer Personality Analysis**
  * Wie kaufen die Customer wenn sie happy/ sad sind?
  * Is there a certain work-life balance between happiness status (or enviromental conditions) on purchasing behavior?
  --> dismissed this, because no causal correlation could be found to connect those both ideas in the dataset
@@ -18,13 +19,13 @@ present: Kati, Samuel, Dilara
  * sesionale Einkäufe? Winter Blues etc.? Reasons for purchases?
  * combine Covid19 & World Happiness Data
 
-3. Flight delays prediction & Hotel booking predictions
-4. Word Happiness & Red Wine Quality
+**3. Flight delays prediction & Hotel booking predictions**
+**4. Word Happiness & Red Wine Quality**
 
---> prioritized two datasets:
-  1. World Hapiness
-  2. Customer Personality Analysis
-   -> couldn't defend our gathered ideas and other groups already presented good ideas
+> --> prioritized two datasets:
+> 1. World Hapiness
+> 2. Customer Personality Analysis
+>    -> couldn't defend our gathered ideas and other groups already presented good ideas
 
 - group discussed again and consulted mentor
 - group looked into remaining datasets and agreed, that "Red wine quality prediction" could be an interesting project since the group consists of scientists and one economist 
