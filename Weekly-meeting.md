@@ -7,3 +7,5 @@
 - create folder for the groups --> Samuel
 
 ## 12.Feb.2024
+
+The link to the additional data called Wine Reviews: https://www.kaggle.com/datasets/zynicide/wine-reviews
