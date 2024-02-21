@@ -12,5 +12,8 @@ The link to the additional data called Wine Reviews: https://www.kaggle.com/data
 
 ## 20.Feb.2024
 present are Dilara and Kati
+tickets were discussed and added
+datasets were previewed and ideas were collected
+main datasets were selected
 
 ## 21.Feb.2024
