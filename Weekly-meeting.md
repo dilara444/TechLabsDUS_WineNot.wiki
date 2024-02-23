@@ -17,3 +17,8 @@ present are Dilara and Kati
 * main datasets were selected
 
 ## 21.Feb.2024
+present are Samuel and Dilara
+* tickets were discussed and merged
+* tickets were assigned
+* discussion about other datasets
+* discussion about how to combine the other datasets with the given project/dataset
