@@ -1,4 +1,4 @@
-## 05.Feb.2024
+## 05 Feb.2024
 - Kati is PM for 2 weeks
 - Dilara is Documentator for 2 weeks
 - Tickets created
@@ -6,7 +6,7 @@
 - collect and gather ideas until then
 - create folder for the groups --> Samuel
 
-## 12.Feb.2024
+## 12nd Feb.2024
 
 The link to the additional data called Wine Reviews: https://www.kaggle.com/datasets/zynicide/wine-reviews
 Dataset Discussion:
@@ -18,20 +18,20 @@ Unfortunately, we encountered some challenges with the push and pull functions o
 File Upload Procedure:
 Uploading files on GitHub was another point of discussion. We covered the steps involved in properly uploading and managing files within the repository. If you encountered any difficulties or have further questions regarding this process, please don't hesitate to reach out. We want to make sure everyone is comfortable with the file management procedures.
 
-## 20.Feb.2024
+## 20 Feb.2024
 present are Dilara and Kati
 * tickets were discussed and added
 * datasets were previewed and ideas were collected
 * main datasets were selected
 
-## 21.Feb.2024
+## 21st Feb.2024
 present are Samuel and Dilara
 * tickets were discussed and merged
 * tickets were assigned
 * discussion about other datasets
 * discussion about how to combine the other datasets with the given project/dataset
 
-## 21.March.2024
+## 21st March.2024
 present are Ekaterina, Samuel and Dilara
 * Workpackeges were discussed
 * everybody showed what they did so far on the new dataset
@@ -51,5 +51,7 @@ present are Ekaterina, Samuel and Dilara
 - Dilara first plot (price x points in a Scatterplot) --> move the legend a litte so outliners become clear
 - Plot the 5 most popular varieties --> plot against price
 
+## 23rd March.2024
 
-
+- cleaned dataset contain altered names for countries that couldn't be mapped previously
+-
