@@ -24,6 +24,10 @@ present are Dilara and Kati
 * datasets were previewed and ideas were collected
 * main datasets were selected
 
+## 17th March 2024
+
+-- agreed on wine review dataset --
+
 ## 21st Feb.2024
 present are Samuel and Dilara
 * tickets were discussed and merged
@@ -54,4 +58,5 @@ present are Ekaterina, Samuel and Dilara
 ## 23rd March.2024
 
 - cleaned dataset contain altered names for countries that couldn't be mapped previously
--
+- What are the conditions for project submission?
+- 
