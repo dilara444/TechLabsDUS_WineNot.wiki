@@ -30,3 +30,26 @@ present are Samuel and Dilara
 * tickets were assigned
 * discussion about other datasets
 * discussion about how to combine the other datasets with the given project/dataset
+
+## 21.March.2024
+present are Ekaterina, Samuel and Dilara
+* Workpackeges were discussed
+* everybody showed what they did so far on the new dataset
+* we agreed on:
+- changing names of country so that its easier to plot for mappings (geopandas)
+- calculate the slopes (Steigung) of prices x points, to show the change in each country
+- decide if the prices depends on many factors (such as agriculture, taxes etc) / if this is considered for some regions of a country
+--> Suppose this for further ideas to work with this dataset
+- when we plot frequency - price ($):
+  - pick one price range and o´plot it against frequency
+  - this shows average quality (in points) and average price all over the world
+- plot the best wines (> 95 points) --> plot against frequency
+- select the plots that we would use choose for the final PP
+- Does Price in Log makes sense? --> Tak fragen
+- Sorts of wine (variety) --> as new plot
+- we can show the best 5 countries with wine --> Diagram from Kati
+- Dilara first plot (price x points in a Scatterplot) --> move the legend a litte so outliners become clear
+- Plot the 5 most popular varieties --> plot against price
+
+
+
