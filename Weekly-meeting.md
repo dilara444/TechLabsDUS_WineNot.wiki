@@ -60,4 +60,8 @@ present are Ekaterina, Samuel and Dilara
 - cleaned dataset contain altered names for countries that couldn't be mapped previously
 - What are the conditions for project submission?
 - Samy heatmap: including the mean price for each country and show the price plot of dilate
-- Katja taste characteristics for best and worst wines in the dataset --> mention that the range of quality is only from 80 to 100 points
+- Katja: taste characteristics for best and worst wines in the dataset --> mention that the range of quality is only from 80 to 100 points
+- Dilara: highest and lowest prices for wine in each country
+
+- check, if the taste review are subjective (points based on what criteria)
+- 
