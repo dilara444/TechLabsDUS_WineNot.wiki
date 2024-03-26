@@ -80,17 +80,24 @@ requirements for for project submission:
 
 26th March 2024
 - All: finish their final notebook and merge in main
-- Samuel: add all codes into final notebook
-          will create blog post concluding of README-file and PP
-- Kati: work on PP & and clean her notebook
-        will get timeline from Samuel
-- Dilara: clean her notebook for Samuel to include into final notebook
-          Look into README.md and adds/ completes this file 
-              --> requirements
-              --> add libraries & describe them; main points to describe research
-              --> Description of type of plots, choice of countries etc.
-          GitHub cleanup
+- Samuel: 
+> * add all codes into final notebook
+> * will create blog post concluding of README-file and PP
+- Kati: 
+> * work on PP & and clean her notebook
+> * will get timeline from Samuel
+- Dilara: 
+> * clean her notebook for Samuel to include into final notebook
+> * Look into README.md and adds/ completes this file
+> > `requirements`
+
+> > `-> add libraries & describe them; main points to describe research`
+
+> > `-> Description of type of plots, choice of countries etc.`
+
+> * GitHub cleanup
 
 
 
           
+***
