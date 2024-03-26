@@ -1,4 +1,4 @@
-## 05 Feb.2024
+## 05th Feb 2024
 - Kati is PM for 2 weeks
 - Dilara is Documentator for 2 weeks
 - Tickets created
@@ -6,7 +6,7 @@
 - collect and gather ideas until then
 - create folder for the groups --> Samuel
 
-## 12nd Feb.2024
+## 12nd Feb 2024
 
 The link to the additional data called Wine Reviews: https://www.kaggle.com/datasets/zynicide/wine-reviews
 Dataset Discussion:
@@ -18,7 +18,7 @@ Unfortunately, we encountered some challenges with the push and pull functions o
 File Upload Procedure:
 Uploading files on GitHub was another point of discussion. We covered the steps involved in properly uploading and managing files within the repository. If you encountered any difficulties or have further questions regarding this process, please don't hesitate to reach out. We want to make sure everyone is comfortable with the file management procedures.
 
-## 20 Feb.2024
+## 20th Feb 2024
 present are Dilara and Kati
 * tickets were discussed and added
 * datasets were previewed and ideas were collected
@@ -35,7 +35,7 @@ present are Samuel and Dilara
 * discussion about other datasets
 * discussion about how to combine the other datasets with the given project/dataset
 
-## 21st March.2024
+## 21st March 2024
 present are Ekaterina, Samuel and Dilara
 * Workpackeges were discussed
 * everybody showed what they did so far on the new dataset
@@ -55,7 +55,7 @@ present are Ekaterina, Samuel and Dilara
 - Dilara first plot (price x points in a Scatterplot) --> move the legend a litte so outliners become clear
 - Plot the 5 most popular varieties --> plot against price
 
-## 23rd March.2024
+## 23rd March 2024
 
 - cleaned dataset contain altered names for countries that couldn't be mapped previously
 - What are the conditions for project submission?
@@ -65,3 +65,32 @@ present are Ekaterina, Samuel and Dilara
 
 - check, if the taste review are subjective (points based on what criteria)
 - 
+
+## 24th March 2024
+- Meeting with Mentor
+- updated about absolved tasks so far
+
+requirements for for project submission:
+- Link to GitHub Repo
+- README.md file should contain basic instructions on how to use our code
+- Project Pitch presentation
+- Project blog post
+  max. 2 pages, team members introduction etc
+ Title, Introduction, Method, Result
+
+26th March 2024
+- All: finish their final notebook and merge in main
+- Samuel: add all codes into final notebook
+          will create blog post concluding of README-file and PP
+- Kati: work on PP & and clean her notebook
+        will get timeline from Samuel
+- Dilara: clean her notebook for Samuel to include into final notebook
+          Look into README.md and adds/ completes this file 
+              --> requirements
+              --> add libraries & describe them; main points to describe research
+              --> Description of type of plots, choice of countries etc.
+          GitHub cleanup
+
+
+
+          
