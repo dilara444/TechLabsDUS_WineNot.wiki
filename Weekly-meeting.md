@@ -37,7 +37,7 @@ present are Samuel and Dilara
 
 ## 21st March 2024
 present are Ekaterina, Samuel and Dilara
-* Workpackeges were discussed
+* Work packages were discussed
 * everybody showed what they did so far on the new dataset
 * we agreed on:
 - changing names of country so that its easier to plot for mappings (geopandas)
